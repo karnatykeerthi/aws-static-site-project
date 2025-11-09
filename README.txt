@@ -6,7 +6,8 @@ Project: Deploy Static Website on AWS
 
 CloudFront Endpoint URL:
 
-d2nhzwxc2b467y.cloudfront.net
+https://d1sq1q2xf4n78i.cloudfront.net/
+
 http://my-024191831901-bucket.s3-website.us-east-2.amazonaws.com
 https://my-024191831901-bucket.s3.amazonaws.com/index.html
 
